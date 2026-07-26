@@ -39,7 +39,7 @@
 **Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,java" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java,rust,swift,go" />
 </p>
 
 **Frontend**
