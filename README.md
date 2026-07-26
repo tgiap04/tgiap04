@@ -2,7 +2,7 @@
 ## **💁‍♂️ Some infomations about me:**
 - 🎂 **D.O.B :** ***xxxx.11.28***
 - 🎓 **I am a student of [Acedemy Of Crytography Technology](https://actvn.edu.vn/)**
-- 👷‍♂️ **I am a ***Web Developer*****
+- 👷‍♂️ **I am a ***Software Engineer*****
 - ⚡ **I like ***playing game, coding, lisening to music*****
 - 🙌 **I'm interested in:**
   
