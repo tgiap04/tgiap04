@@ -72,6 +72,3 @@
   <img src="https://github-readme-stats-rosy-sigma-66.vercel.app/api/top-langs/?username=tgiap04&layout=compact&theme=radical&hide_border=true&v=1" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tgiap04&theme=radical&hide_border=true&v=1" />
-</p>
