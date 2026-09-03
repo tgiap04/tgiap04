@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm <a href="https://bento.me/devt04" target="_blank">GIAP</a></h1>
 
 <p align="center">
-  <em>Software Engineer • Network & System • Photography lover 📷</em>
+  <em>Software Engineer</em>
 </p>
 
 <p align="center">
