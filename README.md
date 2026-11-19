@@ -5,16 +5,16 @@
 </p>
 
 <p align="center">
-  <a href="https://devhatebug.top" target="_blank">
+  <a href="https://zodekit.site" target="_blank">
     <img src="https://img.shields.io/badge/Website-ffffff?style=for-the-badge&logo=google-chrome&logoColor=1f1f1f" />
   </a>
-  <a href="https://www.facebook.com/tgiap.dev/" target="_blank">
+  <a href="https://www.facebook.com/tobie04/" target="_blank">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
   </a>
   <a href="https://www.instagram.com/_tgiap.dev/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=cychipo&style=for-the-badge&color=blueviolet" />
+  <img src="https://komarev.com/ghpvc/?username=tgiap04&style=for-the-badge&color=blueviolet" />
 </p>
 
 ---
