@@ -15,8 +15,7 @@
 
 Software Engineer and student at the [Academy of Cryptography Techniques (ACTVN)](https://actvn.edu.vn/).
 I like building small, fast native tools in **Rust** and full-stack apps with **AI** inside.
-Off the keyboard: computer hardware, photography, networking, gaming and music. Birthday: Nov 28.
-
+Off the keyboard: computer hardware, photography, networking, gaming and music.
 ### Toolbox
 
 <p align="center">
