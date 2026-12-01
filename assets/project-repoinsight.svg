@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="176" viewBox="0 0 480 176" role="img" aria-label="RepoInsight: Desktop app that turns local Git history into an offline, interactive knowledge graph.">
+<style>
+:root{--bg1:#0B1120;--bg2:#111A2E;--fg:#E6EDF3;--muted:#8B98A9;--line:#1E293B;--grid:#1A2338;--card:#0F172A;--blue:#3B82F6;--blue2:#60A5FA;--orange:#FB923C;--chip:#16213A;--win:#0A0F1C}
+@media (prefers-color-scheme: light){:root{--bg1:#F8FAFC;--bg2:#EEF4FF;--fg:#0F172A;--muted:#475569;--line:#E2E8F0;--grid:#E4EAF3;--card:#FFFFFF;--blue:#2563EB;--blue2:#2563EB;--orange:#EA580C;--chip:#EEF2FF;--win:#0F172A}}
+
+.card{fill:var(--card);stroke:var(--line)} .t{font:700 19px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;fill:var(--fg)} .lang{font:500 12.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;fill:var(--muted)}
+.desc{font:400 13.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;fill:var(--muted)} .chipr{fill:var(--chip);stroke:var(--line)} .chipt{font:600 11.5px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:var(--blue2)}
+.ic{fill:none;stroke:var(--blue);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round} .ar{fill:none;stroke:var(--muted);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<defs><linearGradient id="top" x1="0" x2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#F97316"/></linearGradient><clipPath id="c"><rect x="1" y="1" width="478" height="174" rx="14"/></clipPath></defs>
+<rect class="card" x=".5" y=".5" width="479" height="175" rx="14"/>
+<rect x="1" y="1" width="478" height="3" fill="url(#top)" clip-path="url(#c)"/>
+<g transform="translate(24 26)"><path class="ic" d="M2 4.5A2.5 2.5 0 0 1 4.5 2H14l4 4v11.5a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 2 17.5z"/><path class="ic" d="M7.5 10.5 5.5 12.5l2 2M12.5 10.5l2 2-2 2"/></g>
+<text x="54" y="44" class="t">RepoInsight</text>
+<path class="ar" d="M444 36l8-8m-6 0h6v6"/>
+<text x="456" y="144.5" text-anchor="end" class="lang">Vue</text>
+<circle cx="424" cy="140" r="5" fill="#41B883"/>
+<text x="24" y="86" class="desc">Desktop app that turns local Git history into</text><text x="24" y="107" class="desc">an offline, interactive knowledge graph.</text>
+<rect class="chipr" x="24" y="128" width="45" height="24" rx="12"/><text x="46" y="144" text-anchor="middle" class="chipt">vue</text><rect class="chipr" x="76.8" y="128" width="45" height="24" rx="12"/><text x="99" y="144" text-anchor="middle" class="chipt">git</text><rect class="chipr" x="129.6" y="128" width="60" height="24" rx="12"/><text x="160" y="144" text-anchor="middle" class="chipt">graph</text>
+</svg>

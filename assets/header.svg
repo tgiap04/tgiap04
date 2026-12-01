@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="GIAP - Software Engineer">
+<style>
+:root{--bg1:#0B1120;--bg2:#111A2E;--fg:#E6EDF3;--muted:#8B98A9;--line:#1E293B;--grid:#1A2338;--card:#0F172A;--blue:#3B82F6;--blue2:#60A5FA;--orange:#FB923C;--chip:#16213A;--win:#0A0F1C}
+@media (prefers-color-scheme: light){:root{--bg1:#F8FAFC;--bg2:#EEF4FF;--fg:#0F172A;--muted:#475569;--line:#E2E8F0;--grid:#E4EAF3;--card:#FFFFFF;--blue:#2563EB;--blue2:#2563EB;--orange:#EA580C;--chip:#EEF2FF;--win:#0F172A}}
+
+.bg{fill:url(#bg)} .gl{stroke:var(--grid)}
+.hi{font:600 15px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:var(--muted)} .hi tspan.p{fill:var(--orange)}
+.name{font:800 84px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;letter-spacing:-3px}
+.role{font:600 24px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;fill:var(--fg)}
+.tag{font:500 15px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;fill:var(--muted)}
+.chipr{fill:var(--chip);stroke:var(--line)} .chipt{font:600 12.5px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:var(--blue2)}
+.win{fill:var(--win);stroke:#24324D} .bar{fill:#121A2C} .tab{font:500 12px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#94A3B8}
+.ln{font:12.5px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#3B4A63;text-anchor:end} .code{font:13.5px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#CBD5E1}
+.c-kw{fill:#F472B6} .c-ty{fill:#FBBF24} .c-st{fill:#86EFAC} .c-fn{fill:#60A5FA} .c-p{fill:#CBD5E1}
+.cur{fill:#60A5FA;animation:b 1.1s steps(1) infinite}
+.glow{animation:g 6s ease-in-out infinite alternate}
+@keyframes b{50%{opacity:0}} @keyframes g{from{opacity:.55}to{opacity:1}}
+@media (prefers-reduced-motion: reduce){.cur,.glow{animation:none}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--bg1)"/><stop offset="1" style="stop-color:var(--bg2)"/></linearGradient>
+<linearGradient id="nm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B82F6"/><stop offset=".55" stop-color="#6366F1"/><stop offset="1" stop-color="#F97316"/></linearGradient>
+<radialGradient id="r1"><stop offset="0" stop-color="#2563EB" stop-opacity=".45"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient>
+<radialGradient id="r2"><stop offset="0" stop-color="#F97316" stop-opacity=".28"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" class="gl" stroke-width="1"/></pattern>
+<clipPath id="clip"><rect width="1000" height="320" rx="20"/></clipPath>
+<linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity=".15"/></linearGradient>
+<mask id="gm"><rect width="1000" height="320" fill="url(#fade)"/></mask>
+</defs>
+<g clip-path="url(#clip)">
+<rect class="bg" width="1000" height="320"/>
+<rect width="1000" height="320" fill="url(#grid)" mask="url(#gm)" opacity=".7"/>
+<circle class="glow" cx="140" cy="40" r="300" fill="url(#r1)"/>
+<circle class="glow" cx="930" cy="330" r="280" fill="url(#r2)"/>
+</g>
+<rect x=".5" y=".5" width="999" height="319" rx="20" fill="none" style="stroke:var(--line)"/>
+<text x="56" y="78" class="hi"><tspan class="p">~</tspan> whoami</text>
+<text x="50" y="160" class="name" fill="url(#nm)">GIAP</text>
+<text x="56" y="200" class="role">Software Engineer</text>
+<text x="56" y="228" class="tag">Fast native tools in Rust · full-stack web · AI products</text>
+<g transform="translate(56 254)">
+<rect class="chipr" width="58" height="28" rx="14"/><text x="29" y="18.5" text-anchor="middle" class="chipt">rust</text>
+<rect class="chipr" x="68" width="110" height="28" rx="14"/><text x="123" y="18.5" text-anchor="middle" class="chipt">typescript</text>
+<rect class="chipr" x="188" width="58" height="28" rx="14"/><text x="217" y="18.5" text-anchor="middle" class="chipt">ai</text>
+<rect class="chipr" x="256" width="74" height="28" rx="14"/><text x="293" y="18.5" text-anchor="middle" class="chipt">actvn</text>
+</g>
+<g>
+<rect class="win" x="540" y="48" width="412" height="236" rx="12"/>
+<path class="bar" d="M552 48.5h388a11.5 11.5 0 0 1 11.5 11.5v22H540.5V60A11.5 11.5 0 0 1 552 48.5z"/>
+<circle cx="562" cy="66" r="5.5" fill="#FF5F57"/><circle cx="580" cy="66" r="5.5" fill="#FEBC2E"/><circle cx="598" cy="66" r="5.5" fill="#28C840"/>
+<text x="746" y="70" text-anchor="middle" class="tab">giap.rs</text>
+<text x="572" y="120" class="ln">1</text><text x="600" y="120" class="code" xml:space="preserve"><tspan class="c-kw">pub struct </tspan><tspan class="c-ty">Giap</tspan><tspan class="c-p"> {</tspan></text><text x="572" y="141" class="ln">2</text><text x="600" y="141" class="code" xml:space="preserve"><tspan class="c-p">    role: </tspan><tspan class="c-st">&quot;Software Engineer&quot;</tspan><tspan class="c-p">,</tspan></text><text x="572" y="162" class="ln">3</text><text x="600" y="162" class="code" xml:space="preserve"><tspan class="c-p">    school: </tspan><tspan class="c-st">&quot;ACTVN&quot;</tspan><tspan class="c-p">,</tspan></text><text x="572" y="183" class="ln">4</text><text x="600" y="183" class="code" xml:space="preserve"><tspan class="c-p">    stack: [</tspan><tspan class="c-st">&quot;Rust&quot;</tspan><tspan class="c-p">, </tspan><tspan class="c-st">&quot;TS&quot;</tspan><tspan class="c-p">, </tspan><tspan class="c-st">&quot;Python&quot;</tspan><tspan class="c-p">],</tspan></text><text x="572" y="204" class="ln">5</text><text x="600" y="204" class="code" xml:space="preserve"><tspan class="c-p">    loves: [</tspan><tspan class="c-st">&quot;hardware&quot;</tspan><tspan class="c-p">, </tspan><tspan class="c-st">&quot;photo&quot;</tspan><tspan class="c-p">],</tspan></text><text x="572" y="225" class="ln">6</text><text x="600" y="225" class="code" xml:space="preserve"><tspan class="c-p">}</tspan></text><text x="572" y="246" class="ln">7</text><text x="600" y="246" class="code" xml:space="preserve"></text><text x="572" y="267" class="ln">8</text><text x="600" y="267" class="code" xml:space="preserve"><tspan class="c-kw">fn </tspan><tspan class="c-fn">main</tspan><tspan class="c-p">() { </tspan><tspan class="c-ty">Giap</tspan><tspan class="c-p">::</tspan><tspan class="c-fn">ship</tspan><tspan class="c-p">(); }</tspan></text>
+<rect class="cur" x="866" y="254" width="8" height="16" rx="1"/>
+</g>
+</svg>
