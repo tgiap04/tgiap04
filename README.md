@@ -5,7 +5,7 @@
 <br />
 
 <p align="center">
-  <a href="https://zodekit.site"><img src="https://img.shields.io/badge/zodekit.site-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://zodekit.com"><img src="https://img.shields.io/badge/zodekit.site-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://bento.me/devt04"><img src="https://img.shields.io/badge/Bento-2563EB?style=for-the-badge&logo=bento&logoColor=white" alt="Bento" /></a>
   <a href="https://www.facebook.com/tobie04/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
   <a href="https://www.instagram.com/_tgiap.dev/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
