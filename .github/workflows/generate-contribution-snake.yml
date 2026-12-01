@@ -1,4 +1,4 @@
-# Draws the contribution graph as a snake animation and publishes the SVGs
+# Draws the contribution graph (Claude-orange dots) as a snake animation and publishes the SVGs
 # to the `output` branch, which README.md embeds.
 name: Generate contribution snake
 
@@ -27,8 +27,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?palette=github-light&color_snake=#F97316
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#FB923C
+            dist/github-snake.svg?color_snake=#3D3929&color_dots=#EBEDF0,#F6D5C7,#EEAA8E,#E0825E,#C15F3C
+            dist/github-snake-dark.svg?color_snake=#F5F0E8&color_dots=#161B22,#5C2D1E,#8E4630,#C15F41,#D97757
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@1d6ee9b181a81033a16bd707a1401afa978daab4 # v5.0.0

@@ -40,8 +40,8 @@ Off the keyboard: computer hardware, photography, networking, gaming and music. 
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-rosy-sigma-66.vercel.app/api?username=tgiap04&show_icons=true&include_all_commits=true&border_radius=14&bg_color=0F172A&border_color=1E293B&title_color=60A5FA&icon_color=FB923C&text_color=CBD5E1" />
-    <img width="49%" src="https://github-readme-stats-rosy-sigma-66.vercel.app/api?username=tgiap04&show_icons=true&include_all_commits=true&border_radius=14&bg_color=FFFFFF&border_color=E2E8F0&title_color=2563EB&icon_color=EA580C&text_color=334155" alt="GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-rosy-sigma-66.vercel.app/api?username=tgiap04&show_icons=true&border_radius=14&bg_color=0F172A&border_color=1E293B&title_color=60A5FA&icon_color=FB923C&text_color=CBD5E1" />
+    <img width="49%" src="https://github-readme-stats-rosy-sigma-66.vercel.app/api?username=tgiap04&show_icons=true&border_radius=14&bg_color=FFFFFF&border_color=E2E8F0&title_color=2563EB&icon_color=EA580C&text_color=334155" alt="GitHub stats" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-rosy-sigma-66.vercel.app/api/top-langs/?username=tgiap04&layout=compact&langs_count=8&card_width=467&border_radius=14&bg_color=0F172A&border_color=1E293B&title_color=60A5FA&text_color=CBD5E1" />
