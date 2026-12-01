@@ -17,17 +17,6 @@ Software Engineer and student at the [Academy of Cryptography Techniques (ACTVN)
 I like building small, fast native tools in **Rust** and full-stack apps with **AI** inside.
 Off the keyboard: computer hardware, photography, networking, gaming and music. Birthday: Nov 28.
 
-### Featured work
-
-<p>
-  <a href="https://github.com/tgiap04/zode"><img width="49%" src="./assets/project-zode.svg" alt="zode — dev workspace kit built on the Zed editor core" /></a>
-  <a href="https://github.com/tgiap04/transy"><img width="49%" src="./assets/project-transy.svg" alt="transy — hotkey pop-up translator for macOS and GNOME" /></a>
-  <a href="https://github.com/tgiap04/kmaedu"><img width="49%" src="./assets/project-kmaedu.svg" alt="kmaedu — AI learning platform for KMA students" /></a>
-  <a href="https://github.com/tgiap04/meetio"><img width="49%" src="./assets/project-meetio.svg" alt="meetio — AI meeting assistant mobile app" /></a>
-  <a href="https://github.com/tgiap04/examio-be"><img width="49%" src="./assets/project-examio-be.svg" alt="examio — exam platform with a Vietnamese OCR service" /></a>
-  <a href="https://github.com/tgiap04/RepoInsight"><img width="49%" src="./assets/project-repoinsight.svg" alt="RepoInsight — Git history as an interactive knowledge graph" /></a>
-</p>
-
 ### Toolbox
 
 <p align="center">
